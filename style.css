@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #74ebd5,
+        #9face6
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Main weather box */
+
+.card {
+
+    width: 350px;
+
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.2);
+
+    animation: appear 1s ease;
+
+}
+
+
+
+/* Title */
+
+h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+/* Input box */
+
+input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* Button */
+
+button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #6c63ff;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+button:hover {
+
+    transform: scale(1.05);
+
+    background: #6c63ff;
+
+    color: white;
+
+}
+
+
+
+/* Weather information */
+
+h2 {
+
+    margin-top: 25px;
+
+    font-size: 28px;
+
+}
+
+
+
+p {
+
+    margin-top: 15px;
+
+    font-size: 20px;
+
+}
+
+
+
+/* Animation */
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
